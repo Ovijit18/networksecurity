@@ -9,5 +9,9 @@ dill
 pyyaml
 mlflow
 dagshub
+fastapi
+uvicornf
+python-multipart
+jinja2
 
 ##-e . 
