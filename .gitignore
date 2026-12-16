@@ -1,2 +1,10 @@
 venv
 .env
+
+# Generated files
+artefacts/
+logs/
+mlruns/
+mlflow.db
+.DS_Store
+__pycache__/
